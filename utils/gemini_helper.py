@@ -9,7 +9,7 @@ genai.configure(
 )
 
 model = genai.GenerativeModel(
-    "gemini-1.5-flash"
+    "gemini-3.5-flash"
 )
 
 def get_answer(context, question):
